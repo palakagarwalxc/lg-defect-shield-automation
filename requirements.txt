@@ -1,0 +1,5 @@
+pytest>=9.1
+pytest-playwright>=0.9
+pytest-html
+requests>=2.34
+python-dotenv
