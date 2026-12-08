@@ -1,8 +1,13 @@
+# Team's shared docs repo (company GitLab). Never push it to personal GitHub.
+xl-aindlc/
+
 # Virtual environment
 .venv/
 
 # Secrets: real URLs, usernames, passwords
 .env
+# Saved Playwright login sessions
+.auth/
 
 # Python cache
 __pycache__/
