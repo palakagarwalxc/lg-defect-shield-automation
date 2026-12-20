@@ -1,0 +1,16 @@
+{
+  "name": "lg-defect-shield-e2e",
+  "private": true,
+  "scripts": {
+    "auth": "playwright test --project=setup --reporter=list",
+    "test": "playwright test",
+    "open:superadmin": "playwright open --load-storage=.auth/superadmin.json https://lgds-dev.xceloretech.com/dashboard",
+    "open:plantadmin": "playwright open --load-storage=.auth/plantadmin.json https://lgds-dev.xceloretech.com/dashboard",
+    "open:lm": "playwright open --load-storage=.auth/lm.json https://lgds-dev.xceloretech.com/dashboard",
+    "open:user4": "playwright open --load-storage=.auth/user4.json https://lgds-dev.xceloretech.com/dashboard"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.0.0"
+  }
+}
